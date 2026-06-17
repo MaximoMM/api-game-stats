@@ -1,0 +1,11 @@
+# Entornos virtuales
+venv/
+env/
+
+# Archivos secretos (acá vamos a esconder tu API Key después)
+.env
+
+# Archivos basura de Python y Windows
+__pycache__/
+*.pyc
+.DS_Store
